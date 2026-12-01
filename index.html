@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OBMC Enroll Now</title>
+           <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero image">
+ 
+  <!-- Top Navbar -->
+  <div class="navbar">
+    <div class="nav-left">
+      <img src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png" id="logo" width="55" height="55" alt="Logo">
+      <a href="#enrollment-form">Enroll Now</a>
+    </div>
+    <form class="nav-search">
+      <input type="text" placeholder="Search">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <!-- Main Content -->
+  <div class="hero-section" id="enrollment-form">
+    <div class="header-box">
+      <div class="title-row">
+        <img src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png" id="logo" width="80" height="75" alt="Logo">
+        <h1>OBMC Student Enrollment Form</h1>
+      </div>
+      <p>Fill out the form below to enroll for the upcoming school year.</p>
+    </div>
+
+    <div class="form-container">
+      <form>
+        <h2>Student Information</h2>
+
+        <div class="row">
+          <div class="col">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" placeholder="John">
+          </div>
+          <div class="col">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" placeholder="Doe">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="bdate">Birth Date</label>
+            <input type="date" id="bdate" name="bdate">
+          </div>
+          <div class="col">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="" selected disabled>Select...</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="prefer-not-to-say">Prefer not to say</option>
+            </select>
+          </div>
+          <div class="col">
+            <label for="grade">Grade Level</label>
+            <select id="grade" name="grade">
+              <option value="" selected disabled>Select...</option>
+              <option value="7">Grade 7</option>
+              <option value="8">Grade 8</option>
+              <option value="9">Grade 9</option>
+              <option value="10">Grade 10</option>
+            </select>
+          </div>
+        </div>
+
+        <h2 class="section-gap">Contact Details</h2>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="student@example.com">
+        </div>
+
+        <div class="field">
+          <label for="contact">Contact Number</label>
+          <input type="tel" id="contact" name="contact" placeholder="0912-345-6789">
+        </div>
+
+        <h2 class="section-gap">Other Information</h2>
+
+        <div class="field">
+          <label>Mode of Learning</label>
+          <label class="check-row">
+            <input type="radio" name="mode" value="online"> Online
+          </label>
+          <label class="check-row">
+            <input type="radio" name="mode" value="face-to-face"> Face-to-Face
+          </label>
+        </div>
+
+        <div class="confirm-box">
+          <label class="check-row">
+            <input type="checkbox" name="confirm"> I confirm that the information provided is true and complete.
+          </label>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn-submit">Submit Enrollment</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    &copy; 2026 Student Enrollment Page | Blake Shalimar F. Wong | 9-Ruby
+
+  </div>
+
+</body>
+</html>
